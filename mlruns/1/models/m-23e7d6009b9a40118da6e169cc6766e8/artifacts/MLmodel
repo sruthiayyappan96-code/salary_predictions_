@@ -1,0 +1,23 @@
+artifact_path: file:C:/salary_prediction/mlruns/1/models/m-23e7d6009b9a40118da6e169cc6766e8/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.12.10
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types: null
+mlflow_version: 3.18.0
+model_id: m-23e7d6009b9a40118da6e169cc6766e8
+model_size_bytes: 6820
+model_uuid: m-23e7d6009b9a40118da6e169cc6766e8
+prompts: null
+run_id: 4ecda15f86ad4cb19a8d6ca613b766be
+utc_time_created: '2026-11-30 06:34:36.638323'
